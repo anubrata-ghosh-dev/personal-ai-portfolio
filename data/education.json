@@ -1,0 +1,21 @@
+{
+  "degrees": [
+    {
+      "institution": "State University",
+      "degree": "B.S. in Computer Science",
+      "period": "2022 - 2026",
+      "details": "Coursework in data structures, algorithms, databases, and web development. Member of the Computing Club."
+    },
+    {
+      "institution": "General AI Fluency Program",
+      "degree": "Week 6 Capstone: Personal AI Portfolio",
+      "period": "2026",
+      "details": "A cohort-based program focused on practical AI fluency: prompting, tool use, and building small real-world projects with AI assistance."
+    }
+  ],
+  "achievements": [
+    "Completed a full-stack capstone project (this portfolio) from spec to deployment",
+    "Built and deployed three personal web projects using free-tier hosting",
+    "Maintained a 3.7 GPA while working part-time"
+  ]
+}

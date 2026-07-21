@@ -1,0 +1,30 @@
+{
+  "name": "Alex Rivera",
+  "title": "Aspiring Full-Stack Developer",
+  "tagline": "I build clean, functional web applications and I'm learning to make them smarter with AI.",
+  "shortIntro": "Computer Science student focused on full-stack development, currently exploring how AI fluency changes the way software gets built.",
+  "location": "Remote / Open to relocation",
+  "email": "alex.rivera.dev@example.com",
+  "github": "https://github.com/alexrivera-dev",
+  "linkedin": "https://www.linkedin.com/in/alexrivera-dev",
+  "resumeFile": "/resume.pdf",
+  "biography": [
+    "I'm a Computer Science student with a strong interest in building software that solves real, everyday problems. My focus is full-stack web development, and over the past year I've been deliberately practicing AI fluency: learning to use AI tools effectively without letting them replace my own understanding of how things work.",
+    "This portfolio is itself a capstone project for a course on AI fluency. It was built with an AI coding assistant, but every architectural decision, from the tech stack to the file structure, was made with the goal of keeping the project simple, maintainable, and easy for a future employer or collaborator to read."
+  ],
+  "careerInterests": [
+    "Full-stack web development with modern frameworks like Next.js and React",
+    "Practical applications of AI in everyday software products",
+    "Clean, maintainable software architecture over clever complexity"
+  ],
+  "currentLearning": [
+    "TypeScript and strict type safety in larger codebases",
+    "Retrieval-augmented generation (RAG) and how local knowledge bases can power AI features",
+    "Cloud deployment workflows using free-tier platforms like Vercel"
+  ],
+  "futureGoals": [
+    "Land a junior full-stack developer role where I can keep learning from experienced engineers",
+    "Contribute to open-source projects that focus on developer tooling",
+    "Eventually build and ship a small SaaS product of my own"
+  ]
+}

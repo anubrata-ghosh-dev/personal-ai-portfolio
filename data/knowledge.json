@@ -1,0 +1,142 @@
+[
+  {
+    "id": "who-are-you",
+    "category": "Personal Information",
+    "keywords": ["who are you", "who is alex", "name", "introduce yourself", "about you"],
+    "question": "Who are you?",
+    "answer": "I'm Alex Rivera, a Computer Science student and aspiring full-stack developer. I focus on building clean, functional web applications and I'm learning how to use AI tools effectively as part of that work."
+  },
+  {
+    "id": "location",
+    "category": "Personal Information",
+    "keywords": ["where do you live", "location", "based", "relocate"],
+    "question": "Where are you located?",
+    "answer": "I'm currently remote and open to relocation for the right opportunity."
+  },
+  {
+    "id": "education-degree",
+    "category": "Education",
+    "keywords": ["degree", "university", "school", "study", "major", "college"],
+    "question": "What are you studying?",
+    "answer": "I'm working on a B.S. in Computer Science at State University (2022 - 2026), with coursework in data structures, algorithms, databases, and web development."
+  },
+  {
+    "id": "education-capstone",
+    "category": "Education",
+    "keywords": ["capstone", "ai fluency program", "week 6"],
+    "question": "What is this capstone project?",
+    "answer": "This portfolio is my Week 6 Capstone for a General AI Fluency program. It's a full-stack Next.js site that includes this very AI assistant, built using free tools with no paid APIs."
+  },
+  {
+    "id": "projects-overview",
+    "category": "Projects",
+    "keywords": ["projects", "built", "portfolio projects", "worked on"],
+    "question": "What projects have you built?",
+    "answer": "I've built this Personal AI Portfolio, a Task Tracker app, a Weather Dashboard, and a Recipe Finder. You can see details, technologies, and GitHub links for each on the Projects page."
+  },
+  {
+    "id": "project-ai-portfolio",
+    "category": "Projects",
+    "keywords": ["ai portfolio project", "this website", "chatbot project", "assistant project"],
+    "question": "Tell me about the Personal AI Portfolio project.",
+    "answer": "It's this website: a Next.js and TypeScript portfolio with a built-in AI assistant that searches a local JSON knowledge base to answer questions, without relying on any paid AI API."
+  },
+  {
+    "id": "project-task-tracker",
+    "category": "Projects",
+    "keywords": ["task tracker", "task management app"],
+    "question": "What is the Task Tracker project?",
+    "answer": "The Task Tracker is a minimalist task management app with drag-and-drop columns, local storage persistence, and keyboard shortcuts, built with React, TypeScript, and Vite."
+  },
+  {
+    "id": "project-weather",
+    "category": "Projects",
+    "keywords": ["weather dashboard", "weather app"],
+    "question": "What is the Weather Dashboard project?",
+    "answer": "The Weather Dashboard is a responsive app that pulls live forecasts from a free public API and lets users save favorite cities. It's built with JavaScript, HTML, and CSS."
+  },
+  {
+    "id": "project-recipe",
+    "category": "Projects",
+    "keywords": ["recipe finder", "recipe app", "cooking app"],
+    "question": "What is the Recipe Finder project?",
+    "answer": "Recipe Finder helps users find recipes based on ingredients they already have at home, reducing food waste. It's built with React, Node.js, and Express."
+  },
+  {
+    "id": "skills-programming",
+    "category": "Skills",
+    "keywords": ["programming languages", "code in", "languages do you know"],
+    "question": "What programming languages do you know?",
+    "answer": "I'm comfortable with TypeScript, JavaScript, and Python."
+  },
+  {
+    "id": "skills-web",
+    "category": "Skills",
+    "keywords": ["web development skills", "frontend", "react", "next.js", "tailwind"],
+    "question": "What web development skills do you have?",
+    "answer": "I work with React, Next.js, Tailwind CSS, and REST APIs to build responsive, component-based web applications."
+  },
+  {
+    "id": "skills-tools",
+    "category": "Skills",
+    "keywords": ["tools do you use", "git", "github", "vercel", "vs code"],
+    "question": "What tools do you use?",
+    "answer": "Day to day I use Git and GitHub for version control, Vercel for free-tier deployment, and VS Code as my editor."
+  },
+  {
+    "id": "skills-learning",
+    "category": "Skills",
+    "keywords": ["currently learning", "learning now", "studying now"],
+    "question": "What are you currently learning?",
+    "answer": "I'm currently learning retrieval-augmented generation (RAG), how to work effectively with AI coding tools while keeping ownership of code quality, and the fundamentals of testing."
+  },
+  {
+    "id": "achievements",
+    "category": "Achievements",
+    "keywords": ["achievements", "accomplishments", "proud of", "awards"],
+    "question": "What are some of your achievements?",
+    "answer": "I've completed this full-stack capstone project from spec to deployment, built and deployed three personal web projects on free hosting, and maintained a 3.7 GPA while working part-time."
+  },
+  {
+    "id": "career-goals",
+    "category": "Career Goals",
+    "keywords": ["career goals", "future goals", "what do you want to do", "career interests", "aspirations"],
+    "question": "What are your career goals?",
+    "answer": "My goal is to land a junior full-stack developer role where I can keep learning from experienced engineers, contribute to open-source developer tooling, and eventually build a small product of my own."
+  },
+  {
+    "id": "contact-email",
+    "category": "Contact Information",
+    "keywords": ["email", "contact you", "reach you", "get in touch"],
+    "question": "How can I contact you?",
+    "answer": "You can reach me at alex.rivera.dev@example.com, or use the contact form on the Contact page. I'm also on GitHub and LinkedIn, linked in the site footer."
+  },
+  {
+    "id": "contact-github",
+    "category": "Contact Information",
+    "keywords": ["github profile", "github link"],
+    "question": "What is your GitHub?",
+    "answer": "My GitHub profile is github.com/alexrivera-dev, where you can find the source code for all of my projects, including this one."
+  },
+  {
+    "id": "contact-linkedin",
+    "category": "Contact Information",
+    "keywords": ["linkedin", "linkedin profile"],
+    "question": "What is your LinkedIn?",
+    "answer": "You can find me on LinkedIn at linkedin.com/in/alexrivera-dev."
+  },
+  {
+    "id": "resume",
+    "category": "Personal Information",
+    "keywords": ["resume", "cv", "download resume"],
+    "question": "Can I see your resume?",
+    "answer": "Yes, you can view and download my resume from the Resume page using the Download Resume button."
+  },
+  {
+    "id": "how-were-you-built",
+    "category": "Personal Information",
+    "keywords": ["how do you work", "how were you built", "are you an ai", "what powers this chatbot"],
+    "question": "How does this AI assistant work?",
+    "answer": "I'm a lightweight assistant that searches a local JSON knowledge base for keyword matches instead of calling a paid AI model. That keeps this portfolio free to run, and the search logic is modular enough to be swapped for a real LLM later."
+  }
+]

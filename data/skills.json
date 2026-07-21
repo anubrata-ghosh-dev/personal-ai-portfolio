@@ -1,0 +1,37 @@
+{
+  "categories": [
+    {
+      "name": "Programming",
+      "skills": [
+        { "name": "TypeScript", "description": "Comfortable using strict typing to catch bugs before runtime." },
+        { "name": "JavaScript", "description": "Solid grasp of modern ES6+ syntax and asynchronous patterns." },
+        { "name": "Python", "description": "Used for scripting, small data tasks, and coursework." }
+      ]
+    },
+    {
+      "name": "Web Development",
+      "skills": [
+        { "name": "React", "description": "Building component-based interfaces with hooks and context." },
+        { "name": "Next.js", "description": "App Router, route handlers, and server/client component patterns." },
+        { "name": "Tailwind CSS", "description": "Rapid, consistent styling without leaving the markup." },
+        { "name": "REST APIs", "description": "Designing and consuming JSON-based APIs." }
+      ]
+    },
+    {
+      "name": "Tools",
+      "skills": [
+        { "name": "Git & GitHub", "description": "Version control, branching, and pull request workflows." },
+        { "name": "Vercel", "description": "Deploying and managing frontend projects on a free tier." },
+        { "name": "VS Code", "description": "Daily development environment with a lightweight extension set." }
+      ]
+    },
+    {
+      "name": "Currently Learning",
+      "skills": [
+        { "name": "Retrieval-Augmented Generation", "description": "How local knowledge bases can ground AI responses in real data." },
+        { "name": "AI-Assisted Development", "description": "Using AI tools effectively while still owning the architecture and code quality." },
+        { "name": "Testing Fundamentals", "description": "Writing basic unit and integration tests for confidence in changes." }
+      ]
+    }
+  ]
+}
